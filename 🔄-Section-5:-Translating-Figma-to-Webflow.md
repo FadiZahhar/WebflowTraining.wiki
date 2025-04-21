@@ -1,4 +1,3 @@
-<h2>🔄 Section 5: Translating Figma to Webflow</h2>
 <h3>🎯 Goal</h3>
 <p>To transform clean, component-based Figma designs into structured, responsive Webflow builds — <strong>without reinventing the wheel</strong>.</p>
 <p>This section helps your team understand:</p>
