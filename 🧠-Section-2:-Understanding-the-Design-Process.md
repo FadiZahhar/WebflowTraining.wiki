@@ -1,7 +1,3 @@
-Perfect — here’s a detailed version of **Section 2: Understanding the Design Process**, which sets the foundation for smart and scalable work in Webflow:
-
----
-
 ## 🧠 Section 2: Understanding the Design Process
 
 ### 🎯 Why the Process Matters
@@ -97,7 +93,3 @@ Good Webflow development is rooted in good design thinking. With a strong brief,
 - Build faster
 - Collaborate better
 - Maintain easily
-
----
-
-Want to move on to **Section 3: Why Wireframing in Webflow and beyond**, or would you like this section transformed into slides or speaker notes?
