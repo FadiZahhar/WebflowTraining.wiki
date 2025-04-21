@@ -1,5 +1,3 @@
-<html><head></head><body><p>Absolutely! Here's a detailed breakdown of <strong>Section 1: What is Webflow?</strong>, tailored for a training session:</p>
-<hr>
 <h2>🚀 Section 1: What is Webflow?</h2>
 <h3>🧩 <strong>Definition</strong></h3>
 <p><strong>Webflow</strong> is a visual web development platform that allows you to design, build, and launch responsive websites using a no-code or low-code interface. It bridges the gap between design and development by providing the power of code—without writing it.</p>
@@ -55,5 +53,3 @@ SEO Tools | ✅ Native | ✅ Plugin-based | ✅ Manual
 <p>"Designers shouldn't need to learn to code, and developers shouldn't need to rebuild what designers already did."</p>
 </blockquote>
 <p>Webflow empowers creative teams to build pixel-perfect websites without the back-and-forth between design and development. It streamlines collaboration, reduces production time, and increases agility.</p>
-<hr>
-<p>Would you like this turned into slide content next? Or want to continue with <strong>Section 2: Understanding the Design Process</strong>?</p></body></html>
