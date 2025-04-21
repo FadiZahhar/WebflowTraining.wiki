@@ -1,6 +1,3 @@
-<html><head></head><body><p>Here’s a full breakdown for <strong>Section 6: Best Practices in Webflow</strong> — the essential habits, patterns, and systems that lead to scalable, maintainable, and professional-grade websites.</p>
-<hr>
-<h2>✅ Section 6: Best Practices in Webflow</h2>
 <h3>🧠 Why Best Practices Matter</h3>
 <p>Webflow gives you the <em>freedom to build anything</em> — but without structure, that freedom leads to chaos.</p>
 <p>Following a system from the beginning will help you:</p>
@@ -259,5 +256,3 @@ Repeating items | <article>
 <p>Simpler to hand off</p>
 </li>
 </ul>
-<hr>
-<p>Would you like to continue with <strong>Section 7: Final Tips &amp; Resources</strong>, or should I start putting all sections into a professional presentation format?</p></body></html>
