@@ -1,4 +1,3 @@
-<h2>✏️ Section 3: Why Wireframing?</h2>
 <h3>⚙️ <strong>What is a Wireframe?</strong></h3>
 <p>A wireframe is a <strong>low-fidelity visual guide</strong> that outlines the structure of a webpage or app. It focuses on:</p>
 <ul>
