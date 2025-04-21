@@ -1,4 +1,3 @@
-<h2>🎓 Section 7: Final Tips &amp; Resources</h2>
 <p>This closing section reinforces key takeaways and provides your trainees with trusted tools, learning paths, and community support to continue growing after the session.</p>
 <hr>
 <h3>🧭 <strong>7.1 Summary of the Process</strong></h3>
