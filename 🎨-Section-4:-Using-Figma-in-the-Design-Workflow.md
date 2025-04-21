@@ -1,6 +1,3 @@
-
-## 🎨 Section 4: Using Figma in the Design Workflow
-
 ### 🧩 Why Use Figma Before Webflow?
 Figma is a **collaborative interface design tool** that helps teams:
 - Build, test, and iterate UI/UX
