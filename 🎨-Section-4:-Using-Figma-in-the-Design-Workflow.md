@@ -1,6 +1,3 @@
-Here’s a comprehensive breakdown of **Section 4: Using Figma in the Design Workflow**, focusing on how Figma complements Webflow projects by preparing scalable, consistent designs:
-
----
 
 ## 🎨 Section 4: Using Figma in the Design Workflow
 
@@ -88,6 +85,3 @@ Use prebuilt kits to speed up ideation and prototyping.
 - **Think in components.** What you reuse in Figma, you can replicate in Webflow.
 - **Build responsive.** Figma’s auto layout trains you to think mobile-first.
 
----
-
-Would you like to continue to **Section 5: Translating Figma to Webflow**, or want a designed summary slide of Sections 1–4?
